@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms electrolocation_field_read_reentrancy_blocked
+#print axioms electrolocation_field_read_underpaid_rejected
+#print axioms electrolocation_field_read_zero_owner_rejected
+#print axioms electrolocation_field_read_mint_preserves_cap
+#print axioms electrolocation_field_read_mint_conserves_supply_diff
+end LeanVerify
